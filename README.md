@@ -105,3 +105,7 @@ La aplicación permite:
 ---
 
 **Desarrollado con ❤️ usando Amazon Q Developer**
+
+![cap 1](cap1.png)
+
+![cap 2](cap2.png)
