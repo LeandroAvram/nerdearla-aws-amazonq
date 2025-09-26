@@ -62,11 +62,11 @@ Esta aplicación fue construida completamente utilizando **Amazon Q Developer**,
 ### 📸 Capturas del Proceso de Desarrollo
 
 #### Cap1: Solicitud Inicial y Planificación
-![Captura 1 - Solicitud inicial](cap1.png)
+![Cap1](cap1.jpg)
 *Solicitud inicial del usuario para crear la aplicación web de rutinas de ejercicio con React + TypeScript*
 
 #### Cap2: Implementación y Mejoras
-![Captura 2 - Desarrollo y mejoras](cap2.png)
+![Cap2](cap2.jpg)
 *Proceso de implementación, agregado de más ejercicios, funcionalidad de check y mejoras visuales*
 
 *Las imágenes muestran el proceso completo de desarrollo colaborativo con Amazon Q Developer, desde la solicitud inicial hasta la implementación final de todas las funcionalidades.*
